@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pantalla Grande | Cartelera, Horarios y Estrenos</title>
+    <link rel="stylesheet" href="cine.css"> 
+</head>
+<body>
+
+    <header>
+        <h1>Cine Pantalla Grande 🍿🎬</h1>
+        <p>¡Vive la magia del cine en la <em>pantalla más grande</em> de la ciudad! Revisa nuestra cartelera y reserva tu entrada.</p>
+
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li> 
+                
+                <li><a href="#cartelera">Cartelera</a></li>
+                <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="cartelera">
+           <h2>Cartelera de Hoy</h2>
+
+<div class="portadas-peliculas">
+    <div class="pelicula-item">
+        <img src="A.jpg" alt="Poster de Misión Imposible: Retorno"> 
+        <h3>Misión Imposible: Retorno</h3>
+    </div>
+
+    <div class="pelicula-item">
+        <img src="El Misterio del Faro.jpg" alt="Poster de El Misterio del Faro">
+        <h3>El Misterio del Faro</h3>
+    </div>
+
+    <div class="pelicula-item">
+        <img src="Aventura Canina 2.jpg" alt="Poster de Aventura Canina 2">
+        <h3>Aventura Canina 2</h3>
+    </div>
+
+    <div class="pelicula-item">
+        <img src="Una Comedia Romántica.jpg" alt="Poster de Una Comedia Romántica">
+        <h3>Una Comedia Romántica</h3>
+    </div>
+
+    <div class="pelicula-item">
+        <img src="la cuidad en llamas.jpg" alt="La cuidad en llamas">
+        <h3>La cuidad en llamas</h3>
+    </div>
+
+  
+
+            <h3>Horarios de Funciones</h3>
+            
+            <table border="1">
+                <tr>
+                    <th>Película</th>
+                    <th>Hora</th>
+                    <th>Sala</th>
+                    <th>Clasificación</th>
+                    <th>Duración</th>
+                </tr>
+                <tr>
+                    <td><strong>Misión Imposible: Retorno</strong></td>
+                    <td>19:00</td>
+                    <td>1</td>
+                    <td>PG-13</td>
+                    <td>2h 15m</td>
+                </tr>
+                <tr>
+                    <td>El Misterio del Faro</td>
+                    <td><strong>21:30</strong></td>
+                    <td>3</td>
+                    <td>R</td>
+                    <td>1h 45m</td>
+                </tr>
+                <tr>
+                    <td>Aventura Canina 2</td>
+                    <td>16:00</td>
+                    <td>2</td>
+                    <td>G</td>
+                    <td>1h 30m</td>
+                </tr>
+                <tr>
+                    <td>Una Comedia Romántica</td>
+                    <td>18:45</td>
+                    <td>4</td>
+                    <td>PG</td>
+                    <td>1h 50m</td>
+                </tr>
+                <tr>
+                    <td><strong>Thriller en la Ciudad</strong></td>
+                    <td>22:00</td>
+                    <td>1</td>
+                    <td>R</td>
+                    <td>2h 05m</td>
+                </tr>
+                <tr>
+                    <td>Documental: Vía Láctea</td>
+                    <td>17:30</td>
+                    <td>5</td>
+                    <td>G</td>
+                    <td>1h 20m</td>
+                </tr>
+                <tr>
+                    <td>Acción Extrema</td>
+                    <td><strong>20:15</strong></td>
+                    <td>2</td>
+                    <td>PG-13</td>
+                    <td>2h 10m</td>
+                </tr>
+                <tr>
+                    <td>El Mundo de los Colores</td>
+                    <td>14:00</td>
+                    <td>4</td>
+                    <td>G</td>
+                    <td>1h 10m</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="sobre-nosotros">
+            <h2>Sobre "Pantalla Grande"</h2>
+            <p>Somos el cine con **la mejor calidad de sonido** y proyección de la región. Nos esforzamos por ofrecer una experiencia cinematográfica _inmersiva e inolvidable_ para toda la familia.</p>
+            <h3>Nuestras Promociones</h3>
+            <ol>
+                <li>Martes de 2x1 en entradas.</li>
+                <li>Descuento para estudiantes y tercera edad.</li>
+                <li>Combo de palomitas XL los fines de semana.</li>
+            </ol>
+        </section>
+
+        <hr>
+        
+        <section id="contacto">
+            <h2>Formulario de Contacto</h2>
+            <form action="/enviar-mensaje" method="POST"> 
+                
+                <div>
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                
+                <div>
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div>
+                    <label for="mensaje">Comentarios o Preguntas:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                </div>
+                
+                <input type="submit" value="Enviar Mensaje">
+                
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2025 Cine Pantalla Grande. Todos los derechos reservados.</p>
+        <p>Síguenos en nuestras redes: <a href="https://www.facebook.com/pantallagrande" target="_blank">Facebook (enlace externo)</a></p>
+    </footer>
+
+</body>
+</html>
